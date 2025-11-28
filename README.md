@@ -1,0 +1,2 @@
+# Sonlar_ustida_amaller
+1dan_10darajagacha
